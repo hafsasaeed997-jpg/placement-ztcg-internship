@@ -1,0 +1,20 @@
+title = "placement-ztcg-internship gitleaks config"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "bearer-token"
+description = "Bearer token detected"
+regex = '''(?i)bearer\s+[a-zA-Z0-9\-._~+/]{20,}'''
+keywords = ["bearer"]
+
+[allowlist]
+description = "Allow synthetic test data only"
+paths = [
+  '''tests/.*''',
+  '''.*\.md$'''
+]
+regexes = [
+  '''(?i)(example|synthetic|decoy|fake|test)[-_]?token'''
+]
