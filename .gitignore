@@ -1,0 +1,22 @@
+# Secrets - never upload these
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Logs and data
+*.log
+logs/
+data/
+
+# System files
+.DS_Store
+Thumbs.db
+.vscode/
